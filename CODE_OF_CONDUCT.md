@@ -2,7 +2,7 @@
 
 [![Code of Conduct](https://img.shields.io/badge/Code%20of%20Conduct-Open‑Source-blue.svg?style=for-the-badge)](CODE_OF_CONDUCT.md)
 
-This Code of Conduct applies to all spaces in the **BlackStone Stock** project — including code, documentation, issue trackers, mailing lists, chat channels, wikis, blogs, social media, and any other communication channels used by the project.
+This Code of Conduct applies to all spaces in the **Amazon Top 50 Bestselling Books 2009-2019** project — including code, documentation, issue trackers, mailing lists, chat channels, wikis, blogs, social media, and any other communication channels used by the project.
 
 ---
 
